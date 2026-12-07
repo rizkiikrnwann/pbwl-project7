@@ -23,7 +23,7 @@ Project ini adalah pengembangan Project 6 dengan login dan CRUD User.
 
 ## Menjalankan project
 
-1. Buat database `dbakademik`.
+1. Buat database `dbpbwl-project7`.
 2. Import `database.sql`.
 3. Jalankan `composer install` jika folder `vendor` belum tersedia.
 4. Buka `http://localhost/project7`.
